@@ -22,7 +22,7 @@ public final class SuggestionPanel {
         int border = dark ? 0xFF3A3A3A : 0xFFBDBDBD;
 
         ctx.fill(x, y, x + w, y + H, bg);
-        ctx.drawBorder(x, y, w, H, border);
+        Gfx.border(ctx, x, y, w, H, border);
         if (status != null) {
             ctx.drawText(tr, status, x + 6, y + 4, dim, false);
             return;

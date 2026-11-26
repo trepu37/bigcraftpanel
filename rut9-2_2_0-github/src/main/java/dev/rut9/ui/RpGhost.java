@@ -34,7 +34,7 @@ public final class RpGhost {
         // 2) список вариантов
         int n = v.size(), x = 4, w = width(sw), y = top(sh, n);
         ctx.fill(x, y, x + w, y + n * ROW + 3, dark ? 0xCC101010 : 0xE6F2F2F2);
-        ctx.drawBorder(x, y, w, n * ROW + 3, dark ? 0xFF3A3A3A : 0xFFBDBDBD);
+        Gfx.border(ctx, x, y, w, n * ROW + 3, dark ? 0xFF3A3A3A : 0xFFBDBDBD);
         for (int i = 0; i < n; i++) {
             int ry = y + 2 + i * ROW;
             boolean hover = mx >= x && mx < x + w && my >= ry && my < ry + ROW;
