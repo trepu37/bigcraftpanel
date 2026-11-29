@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "dev.rut9.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["ChatScreenMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
